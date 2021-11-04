@@ -1,0 +1,1 @@
+If you have an environment that requires all PowerShell scripts to be digitally signed using a code signing certificate, you will need to sign the scripts you want to use. Scripts in this repository are intentionally left unsigned, as different environments trust different code signning certificates.
