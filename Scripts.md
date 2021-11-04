@@ -4,7 +4,6 @@ This PowerShell script removes entries left over in Security Center 2 on Microso
 * Verbose
 * Debug
 * WhatIf
-* Confirm
 
 ## Version History
 ### 1.0.0
