@@ -1,1 +1,1 @@
-Welcome to the fcdeployment-scripts wiki!
+This wiki contains detailed documentation for a the fcdeployment-scripts repository, which holds a collection of scripts for use in deploying FortiClient at [Case Western Reserve University](https://case.edu).
