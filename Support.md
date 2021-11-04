@@ -1,0 +1,1 @@
+Support (including bug fixes and new features) is provided as the time of the developer(s) allows. Please use the [issue tracker](https://github.com/cwru-non-academic/fcdeployment-scripts/issues) to report issues. Search first to see if your issue has already been reported.
