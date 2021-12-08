@@ -21,8 +21,8 @@ Initial and final release. This was quickly replaced with `Remove-EndpointSecuri
 
 ## System Requirements
 * **Operating System:**
-** Microsoft Windows Vista or latter
-** Microsoft Server 2008 or latter
+    * Microsoft Windows Vista or latter
+    * Microsoft Server 2008 or latter
 * **PowerShell Version:** 5.1
 * **Running User:** Member of the local administrators group.
 
